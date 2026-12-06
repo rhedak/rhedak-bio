@@ -107,6 +107,7 @@ window.SITE = {
     "anime-character-creator",
     "fantasy-map-generator",
     "audiobook_tts",
+    "imagine",
   ],
   maxRepos: 9,
 
