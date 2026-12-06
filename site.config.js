@@ -77,7 +77,7 @@ window.SITE = {
     },
     {
       title: "Malfoid: The Girl who Yearned",
-      blurb: "A free fan webcomic retelling Philosopher's Stone with a split point of view between Harry and Draconia Malfoy.",
+      blurb: "A free fan webcomic retelling Philosopher's Stone with a split point of view between Harry and Draconia Malfoy. Art drawn with Grok Imagine.",
       url: "https://rhedak.github.io/malfoid-the-girl-who-yearned/",
       image: "assets/cover-malfoid.webp",
       alt: "Cover of Malfoid: The Girl who Yearned: Draconia and Harry back to back with wands",
