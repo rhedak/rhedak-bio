@@ -85,6 +85,14 @@ window.SITE = {
       where: "Free webcomic · Fan work",
     },
     {
+      title: "Malfoid: Interactive Visual Novel",
+      blurb: "An unofficial fan story told over four school years. Play as Harry in the browser by picking choices, or with your own AI agent.",
+      url: "https://rhedak.github.io/anime_ai_companion-packs/malfoid/",
+      image: "assets/cover-malfoid-vn.webp",
+      alt: "Harry and Draconia dancing at the Yule Ball",
+      where: "Free visual novel · Fan work",
+    },
+    {
       title: "Malfoid Gallery",
       blurb: "A gallery of Malfoid art: daily posts, Draconia Malfoid and Grok Imagine pictures.",
       url: "https://malfoid.jp/",
